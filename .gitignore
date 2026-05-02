@@ -1,0 +1,12 @@
+# 個人設定ファイル（絶対にコミットしないこと）
+customer-promises.md
+do-not-decision-log.md
+brand-guidelines.md
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
